@@ -1,0 +1,7 @@
+[project]
+name = "moving-ball-python"
+version = "0.1.0"
+description = "Voorbeeld van een bewegende bal"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["raylib>=5.5.0.4"]
